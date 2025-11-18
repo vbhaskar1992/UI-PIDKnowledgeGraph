@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PID Graph Chat</title>
+
+    <!-- Importmap FIRST -->
+    <script type="importmap">
+    {
+      "imports": {
+        "react/": "https://aistudiocdn.com/react@^19.2.0/",
+        "react": "https://aistudiocdn.com/react@^19.2.0",
+        "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+      }
+    }
+    </script>
+
+    <!-- Tailwind CDN SECOND -->
+    <!-- <script src="https://cdn.tailwindcss.com"></script> -->
+
+    <!-- Tailwind Config THIRD -->
+    <!-- <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              'gemini-blue': '#1a73e8',
+              'gemini-grey': '#f1f3f4',
+              'gemini-dark-bg': '#202124',
+              'gemini-dark-surface': '#303134',
+              'gemini-dark-text': '#e8eaed',
+            }
+          }
+        }
+      }
+    </script> -->
+
+    <!-- Optional custom CSS -->
+    <link rel="stylesheet" href="/src/index.css">
+  </head>
+
+  <body class="bg-white dark:bg-gemini-dark-bg">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
